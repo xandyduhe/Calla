@@ -1,0 +1,26 @@
+/* Calla's paper planner look: cream paper, ivory cards, ink text, plum accents. */
+:root {
+  --paper: #F5EFE5; --card: #FCF8F0; --ink: #302B26; --mid: #574B3E;
+  --taupe: #75695B; --line: #E6DCCD; --plum: #803D68;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 48px 22px 64px; }
+h1, h2, h3 { font-family: "New York", ui-serif, Georgia, "Times New Roman", serif; font-weight: 500; line-height: 1.2; }
+h1 { font-size: 40px; margin: 0 0 6px; }
+h2 { font-size: 25px; margin: 40px 0 10px; }
+h3 { font-size: 19px; margin: 24px 0 6px; }
+.lede { color: var(--mid); font-size: 19px; margin: 0 0 28px; }
+.meta { color: var(--taupe); font-size: 14px; }
+a { color: var(--plum); }
+.card { background: var(--card); border-radius: 16px; padding: 18px 22px; margin: 14px 0; }
+.card p:first-child { margin-top: 0; } .card p:last-child { margin-bottom: 0; }
+ul { padding-left: 22px; } li { margin: 6px 0; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; margin: 0 0 36px; font-size: 15px; }
+nav a { text-decoration: none; }
+.brand { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+.brand span { width: 40px; height: 40px; border-radius: 50%; background: var(--plum); display: inline-block; }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--taupe); font-size: 14px; }
